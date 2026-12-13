@@ -11,53 +11,30 @@
       main { width: min(100%, 880px); margin: 0 auto; padding: 40px 48px; border: 1px solid #d5dcd3; border-radius: 12px; background: #fffdf8; }
       h1 { font-size: 26px; margin: 0 0 4px; letter-spacing: .02em; }
       .role { color: #17664e; font-size: 15px; font-weight: 600; margin: 0 0 8px; }
-      .contact { color: #626c65; font-size: 14px; margin: 0 0 20px; }
       nav { margin: 0 0 24px; font-size: 14px; }
       nav a { color: #17664e; margin-right: 16px; }
       h2 { font-size: 18px; margin: 28px 0 10px; padding-bottom: 6px; border-bottom: 1px solid #d5dcd3; }
-      h3 { font-size: 16px; margin: 16px 0 2px; }
-      .meta { color: #626c65; font-size: 14px; margin: 0 0 4px; }
       ul { margin: 6px 0 0; padding-left: 20px; line-height: 1.75; font-size: 15px; }
       li { margin-bottom: 5px; }
-      strong { color: #222d29; }
     </style>
   </head>
   <body>
     <main>
       <h1>李昊旻</h1>
       <p class="role">路径规划 / 规划控制算法工程师</p>
-      <p class="contact">电话：18933192708 ｜ 邮箱：haomin_li@qq.com</p>
-      <nav>
+      <nav aria-label="简历导航">
         <a href="./resume-work.html">工作经历 →</a>
         <a href="./resume-projects.html">项目与科研 →</a>
       </nav>
 
       <h2>个人简介</h2>
+      <p>从事移动机器人与低速辅助驾驶的规划控制开发，主要关注局部路径、轨迹与速度规划。</p>
+
+      <h2>核心技能</h2>
       <ul>
-        <li>2 年以上规划控制算法工程经验，聚焦智能轮椅辅助驾驶等低速场景的纵向速度规划、局部路径规划与局部轨迹规划，覆盖建模、实现、实车调试到量产交付。</li>
-        <li>独立负责阿克曼底盘辅助驾驶纵向速度规划模块，先后落地基于五次曲线与 QP 优化的两代方案，含问题建模、目标与约束设计、数值求解与实时工程优化。</li>
-        <li>具备局部路径 / 轨迹规划经验：离线路径库规划、路径搜索与平滑、碰撞检测、候选轨迹评价与运动学可行性处理；了解全局导航至局部规划的完整架构。</li>
-        <li>具备移动机器人系统开发经验：规划、控制、定位、二维环境建模、点云处理与规划感知联调，有单元测试、仿真测试、日志分析与实车问题闭环经验。</li>
+        <li>C++、Python、ROS、Linux</li>
+        <li>路径搜索、轨迹优化、仿真与实车调试</li>
       </ul>
-
-      <h2>教育经历</h2>
-      <h3>华南农业大学</h3>
-      <p class="meta">机器人工程 · 硕士 ｜ 工程学院 ｜ 2021.09 – 2024.06</p>
-      <h3>北京理工大学</h3>
-      <p class="meta">装甲车辆工程 · 本科 ｜ 机械与车辆学院 ｜ 2016.09 – 2020.06</p>
-
-      <h2>专业技能</h2>
-      <ul>
-        <li><strong>规划算法：</strong>Dijkstra、<code>A*</code>、<code>HA*</code> 搜索式规划，RRT / <code>RRT*</code> 采样式规划；最优多项式轨迹生成、QP 速度优化、Piecewise Jerk 路径优化、离线路径库局部轨迹规划；了解 DWA、TEB。</li>
-        <li><strong>数值优化：</strong>QP / SQP 问题建模与工程应用，目标函数与约束设计，熟练使用 OSQP、Ceres。</li>
-        <li><strong>规划系统：</strong>掌握全局导航、局部路径、局部轨迹与纵向速度规划的整体架构及上下游数据关系；熟悉栅格地图与点云处理，了解建图定位算法。</li>
-        <li><strong>工程能力：</strong>熟练 C++，掌握 Python / C；熟悉 ROS、Linux / Ubuntu、Git、ImGui；具备单元测试、性能分析、跨模块联调与实车调试能力；熟练使用 AI Agent 辅助编程。</li>
-      </ul>
-
-      <nav style="margin-top: 32px; padding-top: 16px; border-top: 1px solid #d5dcd3;">
-        <a href="./resume-work.html">工作经历 →</a>
-        <a href="./resume-projects.html">项目与科研 →</a>
-      </nav>
     </main>
   </body>
 </html>
